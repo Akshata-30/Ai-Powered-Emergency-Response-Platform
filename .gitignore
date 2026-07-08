@@ -1,0 +1,21 @@
+# Backend build output
+**/target/
+**/build/
+
+# Frontend dependencies and builds
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Local secrets
+**/.env
+**/.env.*
+**/application.properties
+!**/.env.example
+!**/application-example.properties
+
+# IDE and OS files
+**/.idea/
+**/.vscode/
+.DS_Store
+*.iml
